@@ -16,7 +16,7 @@ Staging: `git add <path_to_file_edited>`
 
 Committing: `git commit -m "Messaggio del commit"`
 
-Pushing: `git push`
+Pushing: `git push -u origin <nome_branch>`
 
 
 
